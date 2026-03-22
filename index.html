@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rando Ardeche & Jura - Avril 2026</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #ffffff;
+      --ink: #1f2a28;
+      --muted: #5c6a67;
+      --line: #d9dfdd;
+      --brand: #2d7f6f;
+      --brand-2: #1e5b50;
+      --chip: #e8f3f0;
+      --shadow: 0 8px 24px rgba(22, 38, 34, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #eef4f2 0%, var(--bg) 180px);
+      color: var(--ink);
+      font-family: "Avenir Next", "Segoe UI", "Trebuchet MS", sans-serif;
+      line-height: 1.45;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    header {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.35rem, 2.5vw, 2rem);
+      letter-spacing: 0.2px;
+    }
+
+    .sub {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .toplinks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+    }
+
+    h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+
+    .stage {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      background: #fff;
+    }
+
+    .meta {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .chip {
+      background: var(--chip);
+      color: var(--brand-2);
+      border: 1px solid #c8e3db;
+      border-radius: 999px;
+      padding: 4px 8px;
+      font-size: 0.82rem;
+    }
+
+    ul {
+      margin: 8px 0;
+      padding-left: 18px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      border: 1px solid var(--brand);
+      background: var(--brand);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 10px;
+      padding: 7px 10px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .btn.secondary {
+      background: #fff;
+      color: var(--brand-2);
+      border-color: #9bc7bc;
+    }
+
+    .ter {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    footer {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Rando Ardeche & Jura - Avril 2026</h1>
+      <p class="sub">Recap simple: etapes, points de passage, kilometrage, type de sentier et liens GPX.</p>
+      <nav class="toplinks">
+        <a class="pill" href="#ardeche">Ardeche (19-21 avril)</a>
+        <a class="pill" href="#jura">Jura (28-29 avril)</a>
+        <a class="pill" href="#hotels">Hebergements</a>
+        <a class="pill" href="#trains">Liaisons TER utiles</a>
+      </nav>
+    </header>
+
+    <section id="ardeche" class="section grid">
+      <h2>Ardeche</h2>
+
+      <article class="stage">
+        <h3>J1 - Bollene La Croisiere -> Vallon-Pont-d'Arc</h3>
+        <div class="meta">
+          <span class="chip">Distance estimee: 46,4 km</span>
+          <span class="chip">Type: routes secondaires + chemins de plateau</span>
+          <span class="chip">Contrainte: au-dessus de 45 km</span>
+        </div>
+        <ul>
+          <li>Bollene La Croisiere</li>
+          <li>Saint-Martin-d'Ardeche</li>
+          <li>Aigueze / Le Garn</li>
+          <li>Vallon-Pont-d'Arc</li>
+        </ul>
+        <p class="ter">Option plus courte possible: Saint-Martin-d'Ardeche -> Vallon (28,6 km).</p>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=4.7081253,44.2715691%7C4.5665754,44.3011856%7C4.5551677,44.3039508%7C4.4720906,44.3065698%7C4.3928900,44.4048000&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX J1 complet</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=4.5665754,44.3011856%7C4.5551677,44.3039508%7C4.4720906,44.3065698%7C4.3928900,44.4048000&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX J1 court (28,6 km)</a>
+        </div>
+      </article>
+
+      <article class="stage">
+        <h3>J2 - Vallon -> Saint-Remeze -> Larnas -> Viviers</h3>
+        <div class="meta">
+          <span class="chip">Distance estimee: 37,3 km</span>
+          <span class="chip">Type: GR4F + petites routes + logique GR42</span>
+          <span class="chip">Cible: ok (ideal 35-45 km)</span>
+        </div>
+        <ul>
+          <li>Vallon-Pont-d'Arc</li>
+          <li>Saint-Remeze</li>
+          <li>Larnas</li>
+          <li>Saint-Montan</li>
+          <li>Viviers</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=4.3928900,44.4048000%7C4.5012053,44.3919384%7C4.5985317,44.4481237%7C4.6241881,44.4403324%7C4.6898398,44.4830206&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX J2</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://admin.destination-parc-monts-ardeche.fr/api/fr/treks/35124/de-vallon-pont-darc-a-saint-martin-dardeche-par-le-gr4f.gpx">GPX officiel GR4F</a>
+        </div>
+      </article>
+
+      <article class="stage">
+        <h3>J3 - Version optimisee avec TER</h3>
+        <div class="meta">
+          <span class="chip">Distance marche: 36,9 km</span>
+          <span class="chip">Type: ViaRhona + chemins vallonnes</span>
+          <span class="chip">Avec TER: Montelimar -> Loriol</span>
+        </div>
+        <ul>
+          <li>Viviers -> Rochemaure -> Montelimar gare (22,1 km)</li>
+          <li>TER Montelimar -> Loriol-sur-Drome</li>
+          <li>Loriol -> Mirmande -> Loriol (14,8 km)</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=4.6898398,44.4830206%7C4.7034800,44.5874000%7C4.7456252,44.5593003&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX J3 partie 1</a>
+          <a class="btn" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=4.8222790,44.7518413%7C4.8360583,44.6983870%7C4.8222790,44.7518413&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX J3 partie 2</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=4.8222790,44.7518413%7C4.8730928,44.6433772%7C4.8360583,44.6983870%7C4.8222790,44.7518413&profile=hiking-mountain&alternativeidx=0&format=gpx">Variante Marsanne (plus long)</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="jura" class="section grid">
+      <h2>Jura</h2>
+
+      <article class="stage">
+        <h3>J1 - Saint-Amour -> Cernon (option principale)</h3>
+        <div class="meta">
+          <span class="chip">Distance estimee: 41,1 km</span>
+          <span class="chip">Type: forets + pistes + petites routes</span>
+          <span class="chip">Repere: logique GR9 locale</span>
+        </div>
+        <ul>
+          <li>Saint-Amour</li>
+          <li>Arinthod</li>
+          <li>Cernon</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=5.3421832,46.4358751%7C5.5661400,46.3935000%7C5.6491083,46.4026992&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX Jura J1 (Cernon)</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=5.3421832,46.4358751%7C5.5661400,46.3935000%7C5.6628070,46.3868585&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX Jura J1 (Vouglans)</a>
+        </div>
+      </article>
+
+      <article class="stage">
+        <h3>J2 - Cernon / Vouglans -> Saint-Claude</h3>
+        <div class="meta">
+          <span class="chip">Option Cernon: 36,4 km</span>
+          <span class="chip">Option Vouglans: 32,5 km</span>
+          <span class="chip">Type: combes, forets, entree urbaine finale</span>
+        </div>
+        <ul>
+          <li>Cernon ou Vouglans</li>
+          <li>Moirans-en-Montagne</li>
+          <li>Saint-Claude</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=5.6491083,46.4026992%7C5.7255731,46.4310630%7C5.8643866,46.3874699&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX Jura J2 (dep. Cernon)</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://brouter.de/brouter?lonlats=5.6628070,46.3868585%7C5.7255731,46.4310630%7C5.8643866,46.3874699&profile=hiking-mountain&alternativeidx=0&format=gpx">GPX Jura J2 (dep. Vouglans)</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="hotels" class="section grid">
+      <h2>Hebergements (priorite)</h2>
+
+      <article class="stage">
+        <h3>Nuit du 18 avril - Avignon Centre</h3>
+        <ul>
+          <li>Priorite 1: ibis budget Avignon Centre (intra-muros, proche gare)</li>
+          <li>Priorite 2: Hotel Central Avignon (hyper centre)</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://all.accor.com/hotel/2603/index.fr.shtml">Site ibis budget</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://www.hotel-central-avignon.com/">Site Hotel Central</a>
+        </div>
+      </article>
+
+      <article class="stage">
+        <h3>Nuit du 19 avril - Vallon-Pont-d'Arc</h3>
+        <ul>
+          <li>Priorite 1: Hotel Le Passage de Vallon (centre bourg)</li>
+          <li>Priorite 2: Hotel Berneron (centre Vallon)</li>
+          <li>Priorite 3: Le Clos des Bruyeres</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://www.cirkwi.com/zh/point-interet/4536072-hotel-le-passage-de-vallon">Infos Le Passage</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://hotel-ardeche.com/">Site Berneron</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://www.closdesbruyeres.fr/">Site Clos des Bruyeres</a>
+        </div>
+      </article>
+
+      <article class="stage">
+        <h3>Nuit du 20 avril - Viviers</h3>
+        <ul>
+          <li>Priorite 1: Hostellerie Charles de Foucauld (centre de Viviers)</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://hotelviviers.fr/">Site Hostellerie Charles de Foucauld</a>
+        </div>
+      </article>
+
+      <article class="stage">
+        <h3>Nuit du 27 avril - Saint-Amour</h3>
+        <ul>
+          <li>Priorite 1: Hotel du Commerce (coeur de Saint-Amour)</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://hotelducommerce-stamourjura.fr/fr/contact">Site Hotel du Commerce</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://tourisme-portedujura.fr/fiche/hebergements/hotel-restaurant-le-commerce/HOTBOU000V508TXT/">Fiche tourisme</a>
+        </div>
+      </article>
+
+      <article class="stage">
+        <h3>Nuit du 28 avril - Cernon / Vouglans</h3>
+        <ul>
+          <li>Priorite 1 (hotel): Hotel Le Vouglans (Orgelet, proche secteur Vouglans)</li>
+          <li>Priorite 2 (Cernon meme): gite local (type Gites de France)</li>
+        </ul>
+        <div class="links">
+          <a class="btn" target="_blank" rel="noopener" href="https://www.hotel-le-vouglans.fr/">Site Hotel Le Vouglans</a>
+          <a class="btn secondary" target="_blank" rel="noopener" href="https://www.jura-tourism.com/gite-chambre-d-hote/gite-ng1721/">Exemple gite a Cernon</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="trains" class="section grid">
+      <h2>Liaisons TER utiles</h2>
+      <article class="stage">
+        <h3>Horaires de train (recap)</h3>
+        <ul>
+          <li>18 avril 2026: Paris Gare de Lyon 15:38 -> Avignon Centre 18:47</li>
+          <li>21 avril 2026: Valence Ville 19:13 -> Paris Gare de Lyon 21:47 (TGV INOUI 6198)</li>
+          <li>27 avril 2026: Paris Gare de Lyon 12:18 -> Saint-Amour 14:35</li>
+          <li>29 avril 2026: Saint-Claude 17:25 -> Paris Gare de Lyon 21:42</li>
+        </ul>
+        <p class="ter">Billets longue distance: deja en poche.</p>
+      </article>
+
+      <article class="stage">
+        <h3>TER a acheter / verifier</h3>
+        <ul>
+          <li>TER manquants a acheter: Avignon Centre -> Bollene La Croisiere</li>
+          <li>TER manquant a acheter: Loriol-sur-Drome -> Valence Ville</li>
+          <li>Pour J3 optimise: TER Montelimar -> Loriol-sur-Drome (trajet court, direct)</li>
+        </ul>
+        <p class="ter">Exemples Montelimar -> Loriol: 11:05-11:18 / 14:07-14:19 / 16:08-16:20 / 17:02-17:14.</p>
+        <p class="ter">Exemples Loriol -> Valence Ville: 17:15-17:28 / 18:21-18:35 / 18:42-18:56.</p>
+        <p class="ter">Horaires TER a reverifier au moment de la reservation (date exacte: 21 avril 2026).</p>
+      </article>
+    </section>
+
+    <footer>
+      Pense-bete: verifier meteo + eau + balisage terrain avant depart. Les GPX sont des aides de preparation.
+    </footer>
+  </main>
+</body>
+</html>
